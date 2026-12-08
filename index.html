@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Início | Minha joia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">Minha joia</a>
+        <nav>
+            <a href="index.html" class="ativo">Início</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="familias.html">Famílias</a>
+            <a href="historia.html">Nossa história</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+    <main>
+        <div class="hero">
+            <div>
+                <!-- Título: "Minha" pequeno + "Joia" grande, com diamante no lugar do pingo do i -->
+                <h1 aria-label="Minha Joia">
+                    <span aria-hidden="true" class="eyebrow">Perfumaria de autor</span>
+                    <span aria-hidden="true" class="minha">Minha</span>
+                    <span aria-hidden="true" class="joia">Jo<span class="dot-i">ı<span class="gem-wrap">
+                                <!-- Diamante dourado (desenho SVG) -->
+                                <svg class="gem" viewbox="0 0 24 24">
+                                    <defs>
+                                        <lineargradient id="gradiente-diamante" x1="0" x2="1" y1="0" y2="1">
+                                            <stop offset="0" stop-color="#fff3c4"></stop>
+                                            <stop offset=".5" stop-color="#d4af37"></stop>
+                                            <stop offset="1" stop-color="#8a6420"></stop>
+                                        </lineargradient>
+                                    </defs>
+                                    <polygon fill="url(#gradiente-diamante)" points="12,1 21,8 12,23 3,8"></polygon>
+                                    <polygon fill="#fff" opacity=".38" points="12,1 21,8 3,8"></polygon>
+                                    <polygon fill="#000" opacity=".18" points="12,8 21,8 12,23"></polygon>
+                                    <path d="M3 8H21M8 8L12 1L16 8L12 23Z" fill="none" opacity=".75" stroke="#fff6d0"
+                                        stroke-width=".6"></path>
+                                </svg>
+                            </span></span>a</span>
+                </h1>
+                <p>Perfumes de assinatura para quem deixa um rastro por onde passa. Violeta, âmbar e madeiras
+                    escuras.</p>
+                <a class="btn" href="#colecao">Ver coleção</a>
+            </div>
+            <!-- Foto do perfume (arquivo frasco.webp, na mesma pasta) -->
+            <div class="frasco">
+                <img alt="Frasco de perfume Minha joia" height="1522" src="./assets/imagensIlustrativas/minhajoia1.png"
+                    width="898" />
+            </div>
+        </div>
+        <div class="faixa">
+            Violeta<span>✦</span>Âmbar<span>✦</span>Incenso<span>✦</span>Baunilha<span>✦</span>Sândalo<span>✦</span>Orquídea
+        </div>
+        <section>
+            <h2>Veja nosso catálogo</h2>
+            <p class="sub">Destaques</p>
+
+            <!--=====================================SISTEMA DE ROLAGEM AQUI=======================================-->
+
+            <div class="carrossel" aria-label="Destaques do catálogo">
+                <button class="seta seta-anterior" type="button" aria-label="Imagem anterior">&#8249;</button>
+
+                <div class="carrossel-pista">
+                    <figure class="slide">
+                        <img src="./assets/carrossel/Design sem nome (5).png" alt="Perfume Minha joia 1">
+                        <figcaption>Lattafa Yara</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="./assets/carrossel/Design sem nome (6).png" alt="Perfume Minha joia 2">
+                        <figcaption>Lattafa Musamam</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="./assets/carrossel/Design sem nome (7).png" alt="Perfume Minha joia 3">
+                        <figcaption>Lattafa Khalid Niche</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="./assets/carrossel/Design sem nome (8).png" alt="Perfume Minha joia 4">
+                        <figcaption>Lattafa Pisa</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="./assets/carrossel/Design sem nome (9).png" alt="Perfume Minha joia 4">
+                        <figcaption>Lattafa Qaed Al Fursan Intense</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="./assets/carrossel/yara-tous.webp" alt="Perfume Minha joia 4">
+                        <figcaption>Lattafa Qaed Al Fursan Intense</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="./assets/carrossel/yara.webp" alt="Perfume Minha joia 4">
+                        <figcaption>Yara</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="./assets/carrossel/yeah-man-parfum.webp" alt="Perfume Minha joia 4">
+                        <figcaption>Yeah man Parfum</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="./assets/carrossel/yeah-man.webp" alt="Perfume Minha joia 4">
+                        <figcaption>Yeah man</figcaption>
+                    </figure>
+                    <figure class="slide">
+                        <img src="./assets/carrossel/yum-yum.webp" alt="Perfume Minha joia 4">
+                        <figcaption>Yum Yum</figcaption>
+                    </figure>
+                </div>
+
+                <button class="seta seta-proxima" type="button" aria-label="Próxima imagem">&#8250;</button>
+            </div>
+
+            <!--==============================================ACABA AQUI===========================================-->
+
+            <p style="margin-top: 32px;">
+                <a class="btn" href="catalogo.html">Ver coleção completa</a>
+            </p>
+        </section>
+        <div class="atalhos">
+            <a href="#familias"><b>Famílias olfativas</b><span>Descubra o aroma que combina com você.</span></a>
+            <a href="#historia"><b>Nossa história</b><span>Conheça a ideia por trás da Minha joia.</span></a>
+            <a href="#contato"><b>Contato</b><span>Fale com a gente e receba novidades.</span></a>
+        </div>
+    </main>
+    <footer>
+        <span>© 2026 Minha joia Perfumaria</span>
+        <span>Atendimento: contato@minhajoia.com.br</span>
+    </footer>
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>
