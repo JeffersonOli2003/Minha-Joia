@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Minha joia | Perfumaria</title>
+
+    <!-- Fontes do Google (precisa de internet) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Liga o arquivo de estilos (CSS) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========== CABEÇALHO: logo e menu ========== -->
+    <header>
+        <a href="#inicio" class="logo">Minha joia</a>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#colecao">Coleção</a>
+            <a href="#familias">Famílias</a>
+            <a href="#historia">Nossa história</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- ========== CONTEÚDO: 5 páginas. O JavaScript mostra uma de cada vez ========== -->
+    <main>
+
+        <!-- ---------- PÁGINA 1: INÍCIO ---------- -->
+        <div class="pagina" data-p="inicio">
+
+            <div class="hero">
+                <div>
+                    <!-- Título: "Minha" pequeno + "Joia" grande, com diamante no lugar do pingo do i -->
+                    <h1 aria-label="Minha Joia">
+                        <span class="eyebrow" aria-hidden="true">Perfumaria de autor</span>
+                        <span class="minha" aria-hidden="true">Minha</span>
+                        <span class="joia" aria-hidden="true">Jo<span class="dot-i">ı<span class="gem-wrap">
+                                    <!-- Diamante dourado (desenho SVG) -->
+                                    <svg class="gem" viewBox="0 0 24 24">
+                                        <defs>
+                                            <linearGradient id="gradiente-diamante" x1="0" y1="0" x2="1" y2="1">
+                                                <stop offset="0" stop-color="#fff3c4" />
+                                                <stop offset=".5" stop-color="#d4af37" />
+                                                <stop offset="1" stop-color="#8a6420" />
+                                            </linearGradient>
+                                        </defs>
+                                        <polygon points="12,1 21,8 12,23 3,8" fill="url(#gradiente-diamante)" />
+                                        <polygon points="12,1 21,8 3,8" fill="#fff" opacity=".38" />
+                                        <polygon points="12,8 21,8 12,23" fill="#000" opacity=".18" />
+                                        <path d="M3 8H21M8 8L12 1L16 8L12 23Z" stroke="#fff6d0" stroke-width=".6"
+                                            fill="none" opacity=".75" />
+                                    </svg>
+                                </span></span>a</span>
+                    </h1>
+
+                    <p>Perfumes de assinatura para quem deixa um rastro por onde passa. Violeta, âmbar e madeiras
+                        escuras.</p>
+                    <a class="btn" href="#colecao">Ver coleção</a>
+                </div>
+
+                <!-- Foto do perfume (arquivo frasco.webp, na mesma pasta) -->
+                <div class="frasco">
+                    <img src="./assets/minhajoia1.png" alt="Frasco de perfume Minha joia" width="898" height="1522">
+                </div>
+            </div>
+
+            <!-- Faixa com as notas -->
+            <div class="faixa">
+                Violeta<span>✦</span>Âmbar<span>✦</span>Incenso<span>✦</span>Baunilha<span>✦</span>Sândalo<span>✦</span>Orquídea
+            </div>
+
+            <!-- Destaques: o script.js copia para cá os 3 primeiros cards da Coleção -->
+            <section>
+                <h2>Destaques</h2>
+                <p class="sub">Três fragrâncias para começar a sua coleção.</p>
+                <div class="cards" id="destaques"></div>
+                <p style="margin-top: 32px;">
+                    <a class="btn" href="#colecao">Ver coleção completa</a>
+                </p>
+            </section>
+
+            <!-- Atalhos para as outras páginas -->
+            <div class="atalhos">
+                <a href="#familias"><b>Famílias olfativas</b><span>Descubra o aroma que combina com você.</span></a>
+                <a href="#historia"><b>Nossa história</b><span>Conheça a ideia por trás da Minha joia.</span></a>
+                <a href="#contato"><b>Contato</b><span>Fale com a gente e receba novidades.</span></a>
+            </div>
+        </div>
+
+
+        <!-- ---------- PÁGINA 2: COLEÇÃO ---------- -->
+        <div class="pagina" data-p="colecao">
+            <section>
+                <h2>Coleção</h2>
+                <p class="sub">Seis fragrâncias, todas em frasco de 50 ml, com fixação de até 12 horas.</p>
+                <!-- Para criar um card novo, copie de <article> até </article> e mude os textos -->
+                <div class="cards">
+                    <!-- Card 1 -->
+                    <article class="card">
+                        <div class="foto"><img src="frasco.webp" alt="Perfume Noite Ametista"></div>
+                        <div class="corpo">
+                            <h3>Noite Ametista</h3>
+                            <p class="descricao">Ideal para quem deseja um perfume marcante e elegante. Violeta, íris e
+                                almíscar com fixação de até 12 horas.</p>
+                            <p class="detalhes">Frasco de 50 ml. Notas de topo: violeta. Notas de fundo: almíscar.
+                                Embalagem pronta para presente.</p>
+                            <p class="preco">R$ 289,00</p>
+                            <p class="quantidade">Quantidade: 10</p>
+                            <!-- Troque 5511999999999 pelo seu WhatsApp (55 + DDD + número) -->
+                            <a class="btn-zap"
+                                href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20o%20perfume%20Noite%20Ametista"
+                                target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                            <button class="btn-info" type="button">Mais informações</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="card">
+                        <div class="foto"><img src="frasco.webp" alt="Perfume Veludo Negro"></div>
+                        <div class="corpo">
+                            <h3>Veludo Negro</h3>
+                            <p class="descricao">Para quem gosta de aromas profundos e sofisticados. Patchouli, cacau e
+                                cedro que ficam na pele o dia todo.</p>
+                            <p class="detalhes">Frasco de 50 ml. Notas de topo: cacau. Notas de fundo: patchouli e
+                                cedro. Embalagem pronta para presente.</p>
+                            <p class="preco">R$ 319,00</p>
+                            <p class="quantidade">Quantidade: 10</p>
+                            <!-- Troque 5511999999999 pelo seu WhatsApp (55 + DDD + número) -->
+                            <a class="btn-zap"
+                                href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20o%20perfume%20Veludo%20Negro"
+                                target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                            <button class="btn-info" type="button">Mais informações</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="card">
+                        <div class="foto"><img src="frasco.webp" alt="Perfume Lírio Roxo"></div>
+                        <div class="corpo">
+                            <h3>Lírio Roxo</h3>
+                            <p class="descricao">Floral delicado e envolvente, perfeito para o dia a dia. Lírio, pera e
+                                baunilha em um frasco de 50 ml.</p>
+                            <p class="detalhes">Frasco de 50 ml. Notas de topo: pera. Notas de fundo: baunilha.
+                                Embalagem pronta para presente.</p>
+                            <p class="preco">R$ 259,00</p>
+                            <p class="quantidade">Quantidade: 10</p>
+                            <!-- Troque 5511999999999 pelo seu WhatsApp (55 + DDD + número) -->
+                            <a class="btn-zap"
+                                href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20o%20perfume%20L%C3%ADrio%20Roxo"
+                                target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                            <button class="btn-info" type="button">Mais informações</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="card">
+                        <div class="foto"><img src="frasco.webp" alt="Perfume Âmbar da Meia-Noite"></div>
+                        <div class="corpo">
+                            <h3>Âmbar da Meia-Noite</h3>
+                            <p class="descricao">Quente e envolvente, para noites especiais. Âmbar, canela e fava tonka
+                                que deixam um rastro inesquecível.</p>
+                            <p class="detalhes">Frasco de 50 ml. Notas de topo: canela. Notas de fundo: âmbar e fava
+                                tonka. Embalagem pronta para presente.</p>
+                            <p class="preco">R$ 339,00</p>
+                            <p class="quantidade">Quantidade: 10</p>
+                            <!-- Troque 5511999999999 pelo seu WhatsApp (55 + DDD + número) -->
+                            <a class="btn-zap"
+                                href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20o%20perfume%20%C3%82mbar%20da%20Meia-Noite"
+                                target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                            <button class="btn-info" type="button">Mais informações</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 5 -->
+                    <article class="card">
+                        <div class="foto"><img src="frasco.webp" alt="Perfume Orquídea Real"></div>
+                        <div class="corpo">
+                            <h3>Orquídea Real</h3>
+                            <p class="descricao">Floral sofisticado e cheio de personalidade. Orquídea, jasmim e sândalo
+                                em equilíbrio perfeito.</p>
+                            <p class="detalhes">Frasco de 50 ml. Notas de topo: jasmim. Notas de fundo: sândalo.
+                                Embalagem pronta para presente.</p>
+                            <p class="preco">R$ 299,00</p>
+                            <p class="quantidade">Quantidade: 10</p>
+                            <!-- Troque 5511999999999 pelo seu WhatsApp (55 + DDD + número) -->
+                            <a class="btn-zap"
+                                href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20o%20perfume%20Orqu%C3%ADdea%20Real"
+                                target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                            <button class="btn-info" type="button">Mais informações</button>
+                        </div>
+                    </article>
+
+                    <!-- Card 6 -->
+                    <article class="card">
+                        <div class="foto"><img src="frasco.webp" alt="Perfume Incenso e Violeta"></div>
+                        <div class="corpo">
+                            <h3>Incenso e Violeta</h3>
+                            <p class="descricao">Defumado e misterioso, para quem gosta de ser lembrado. Incenso, couro
+                                e violeta em um frasco de 50 ml.</p>
+                            <p class="detalhes">Frasco de 50 ml. Notas de topo: violeta. Notas de fundo: incenso e
+                                couro. Embalagem pronta para presente.</p>
+                            <p class="preco">R$ 349,00</p>
+                            <p class="quantidade">Quantidade: 10</p>
+                            <!-- Troque 5511999999999 pelo seu WhatsApp (55 + DDD + número) -->
+                            <a class="btn-zap"
+                                href="https://wa.me/5511999999999?text=Ol%C3%A1%21%20Quero%20o%20perfume%20Incenso%20e%20Violeta"
+                                target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+                            <button class="btn-info" type="button">Mais informações</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <div class="dif">
+                <div><b>12 h</b><span>de fixação</span></div>
+                <div><b>50 ml</b><span>em todos os frascos</span></div>
+                <div><b>Presente</b><span>caixa preta com laço dourado</span></div>
+                <div><b>Amostra</b><span>na primeira compra</span></div>
+            </div>
+        </div>
+
+
+        <!-- ---------- PÁGINA 3: FAMÍLIAS OLFATIVAS ---------- -->
+        <div class="pagina" data-p="familias">
+            <section class="familias">
+                <h2>Famílias olfativas</h2>
+                <p class="sub">Não sabe por onde começar? Escolha o aroma que mais combina com você.</p>
+                <div class="fam">
+                    <div>
+                        <h3>Florais</h3>
+                        <p>Lírio, orquídea e violeta. Suaves e elegantes, do dia à noite.</p>
+                    </div>
+                    <div>
+                        <h3>Amadeirados</h3>
+                        <p>Cedro, vetiver e patchouli. Profundos e marcantes.</p>
+                    </div>
+                    <div>
+                        <h3>Ambarados</h3>
+                        <p>Âmbar, baunilha e resinas. Quentes e envolventes.</p>
+                    </div>
+                    <div>
+                        <h3>Defumados</h3>
+                        <p>Incenso e couro. Para quem gosta de ser lembrado.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+        <!-- ---------- PÁGINA 4: NOSSA HISTÓRIA ---------- -->
+        <div class="pagina" data-p="historia">
+            <section class="sobre">
+                <div class="grande">Um perfume é a primeira coisa que chega e a última que fica.</div>
+                <p>A Minha joia nasceu de uma ideia simples: tratar cada perfume como uma joia de uso diário.
+                    Selecionamos essências raras, trabalhamos em pequenos lotes e embalamos tudo em caixas pretas com
+                    laço dourado, prontas para presente.</p>
+            </section>
+
+            <div class="dif">
+                <div><b>Essências raras</b><span>selecionadas com cuidado</span></div>
+                <div><b>Pequenos lotes</b><span>produção limitada</span></div>
+                <div><b>Para presentear</b><span>embalagem pronta para dar</span></div>
+            </div>
+        </div>
+
+
+        <!-- ---------- PÁGINA 5: CONTATO ---------- -->
+        <div class="pagina" data-p="contato">
+            <section class="contato">
+                <h2>Receba novidades e amostras</h2>
+                <p class="sub">Cadastre seu e-mail e ganhe uma amostra na sua primeira compra.</p>
+
+                <form id="formulario">
+                    <input type="email" placeholder="Seu melhor e-mail" aria-label="E-mail" required>
+                    <button class="btn" type="submit">Quero receber</button>
+                </form>
+                <div id="mensagem-ok" role="status"></div>
+            </section>
+
+            <div class="dif">
+                <div><b>E-mail</b><span>contato@minhajoia.com.br</span></div>
+                <div><b>Amostra</b><span>na sua primeira compra</span></div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer>
+        <span>© 2026 Minha joia Perfumaria</span>
+        <span>Atendimento: contato@minhajoia.com.br</span>
+    </footer>
+
+    <!-- Liga o arquivo JavaScript (fica no fim para o HTML já existir quando ele rodar) -->
+    <script src="script.js"></script>
+</body>
+
+</html>
