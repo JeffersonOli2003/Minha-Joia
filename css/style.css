@@ -28,6 +28,10 @@
   box-sizing: border-box;
 }
 
+html {
+  max-width: 100%;
+}
+
 body {
   margin: 0; /* remove a margem padrão do navegador */
   background: var(--fundo); /* var(--nome) usa uma cor guardada lá em cima */
@@ -36,6 +40,8 @@ body {
   font-weight: 300;
   font-size: 17px;
   line-height: 1.65; /* altura da linha (espaço entre linhas) */
+  max-width: 100%;
+  overflow-x: clip; /* corta qualquer coisa que passe da tela, sem quebrar o header fixo */
 }
 
 a {
@@ -340,6 +346,11 @@ nav a.ativo {
 
 /* Faixa com as notas (violeta ✦ âmbar ...) */
 .faixa {
+  display: flex;
+  flex-wrap: wrap; /* se não couber, quebra para a linha de baixo */
+  justify-content: center;
+  align-items: center;
+  row-gap: 6px;
   text-align: center;
   padding: 20px 5vw;
   border-block: 1px solid var(--dourado);
@@ -732,6 +743,18 @@ footer {
 
   section {
     padding: 64px 5vw;
+  }
+
+  .hero > * {
+    min-width: 0; /* impede o conteúdo do hero de alargar a página */
+  }
+
+  .faixa {
+    font-size: 1rem;
+  }
+
+  .faixa span {
+    margin: 0 10px;
   }
 }
 
